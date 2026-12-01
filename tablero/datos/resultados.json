@@ -1,5 +1,5 @@
 {
- "generado": "2026-11-29T21:54:50+00:00",
+ "generado": "2026-12-01T04:57:40+00:00",
  "dia_eleccion": "2026-11-03",
  "congelado": true,
  "estado_congelado": {
@@ -37,14 +37,14 @@
     "wisconsin",
     "dc"
    ],
-   "MAE_margen": 7.234736511745575,
-   "RMSE_margen": 7.681884533191626,
-   "sesgo_margen": 7.234736511745575,
+   "MAE_margen": 7.234893426170616,
+   "RMSE_margen": 7.681895826851788,
+   "sesgo_margen": 7.234893426170616,
    "cobertura_IC80": 0.42857142857142855,
    "cobertura_IC95": 0.7142857142857143,
    "aciertos_lider": 13,
    "brier": 0.07822249357142856,
-   "crps": 5.044573091751767
+   "crps": 5.04466491563651
   },
   "casi_completos": {
    "n": 4,
@@ -54,14 +54,14 @@
     "new_york",
     "north_carolina"
    ],
-   "MAE_margen": 7.607403882329194,
-   "RMSE_margen": 8.319969056289672,
-   "sesgo_margen": 7.607403882329194,
+   "MAE_margen": 7.605729213193273,
+   "RMSE_margen": 8.318324969308009,
+   "sesgo_margen": 7.605729213193273,
    "cobertura_IC80": 0.25,
    "cobertura_IC95": 0.5,
    "aciertos_lider": 4,
    "brier": 0.00014344749999999925,
-   "crps": 5.601711212822533
+   "crps": 5.600299065574314
   }
  },
  "estados": {
@@ -96,7 +96,7 @@
    "fuente": "Georgia SOS (oficial)",
    "url": "https://results.sos.ga.gov/cdn/results/Georgia/export-11032026GeneralAndSpecialElection.json",
    "actualizado": "2026-11-20T15:51:29.7753279Z",
-   "consultado": "2026-11-29T21:54:52+00:00",
+   "consultado": "2026-12-01T04:57:42+00:00",
    "votos": {
     "D": 2273918.0,
     "R": 1910926.0,
@@ -341,29 +341,29 @@
    "avance_txt": "100% (23,860 of 23,860) precincts reporting",
    "fuente": "California SOS (oficial)",
    "url": "https://api.sos.ca.gov/returns/governor",
-   "actualizado": "November 27, 2026, 12:37 p.m.",
-   "consultado": "2026-11-29T21:54:52+00:00",
+   "actualizado": "November 30, 2026, 8:27 p.m.",
+   "consultado": "2026-12-01T04:57:43+00:00",
    "votos": {
-    "D": 8740865.0,
-    "R": 4571086.0,
+    "D": 8744444.0,
+    "R": 4573637.0,
     "otros": 0.0,
-    "total": 13311951.0
+    "total": 13318081.0
    },
-   "pct_D": 65.66178766733742,
-   "pct_R": 34.338212332662586,
-   "pct_otros": -7.105427357601002e-15,
-   "margen": 31.323575334674835,
-   "error_margen": 8.170575334674837,
-   "error_pct_D": 4.081787667337423,
-   "error_pct_R": -4.081787667337416,
-   "percentil": 0.9216887558914718,
+   "pct_D": 65.65843832906558,
+   "pct_R": 34.341561670934425,
+   "pct_otros": 0.0,
+   "margen": 31.31687665813115,
+   "error_margen": 8.163876658131151,
+   "error_pct_D": 4.078438329065577,
+   "error_pct_R": -4.078438329065577,
+   "percentil": 0.9215507535197677,
    "en_IC80": false,
    "en_IC95": true,
    "lider": "D",
    "favorito": "D",
    "acierto_lider": true,
    "brier": 2.7039999999999816e-05,
-   "crps": 5.421803383950176,
+   "crps": 5.416154794957299,
    "clave": "california",
    "estado_nombre": "California",
    "cargo": "Gobernador",
@@ -376,7 +376,7 @@
    "fuentes": [
     {
      "fuente": "california_sos",
-     "estado": "13,311,951 votos (usada)"
+     "estado": "13,318,081 votos (usada)"
     }
    ],
    "serie": [
@@ -1100,6 +1100,13 @@
      "margen": 31.323575334674835,
      "pct_D": 65.66178766733742,
      "pct_R": 34.338212332662586
+    },
+    {
+     "t": "2026-12-01T04:57:40+00:00",
+     "avance": 1.0,
+     "margen": 31.31687665813115,
+     "pct_D": 65.65843832906558,
+     "pct_R": 34.341561670934425
     }
    ]
   },
@@ -1134,28 +1141,28 @@
    "fuente": "Wikipedia (respaldo, sin % de avance)",
    "url": "https://en.wikipedia.org/wiki/2026_Arizona_gubernatorial_election",
    "actualizado": null,
-   "consultado": "2026-11-29T21:54:53+00:00",
+   "consultado": "2026-12-01T04:57:43+00:00",
    "votos": {
     "D": 1434824.0,
     "R": 1094393.0,
-    "otros": 49930.0,
-    "total": 2579147.0
+    "otros": 48193.0,
+    "total": 2577410.0
    },
-   "pct_D": 55.63172630330881,
-   "pct_R": 42.43236232754473,
-   "pct_otros": 1.93591136914646,
-   "margen": 13.19936397576408,
-   "error_margen": 6.2823639757640795,
-   "error_pct_D": 3.981726303308811,
-   "error_pct_R": -2.2976376724552665,
-   "percentil": 0.8895974529663458,
+   "pct_D": 55.6692183238212,
+   "pct_R": 42.46095886956286,
+   "pct_otros": 1.869822806615943,
+   "margen": 13.20825945425834,
+   "error_margen": 6.2912594542583395,
+   "error_pct_D": 4.0192183238212,
+   "error_pct_R": -2.269041130437138,
+   "percentil": 0.8899134364818779,
    "en_IC80": true,
    "en_IC95": true,
    "lider": "D",
    "favorito": "D",
    "acierto_lider": true,
    "brier": 0.007903209999999996,
-   "crps": 3.9457435968134833,
+   "crps": 3.9526777201927645,
    "clave": "arizona",
    "estado_nombre": "Arizona",
    "cargo": "Gobernador",
@@ -1168,7 +1175,7 @@
    "fuentes": [
     {
      "fuente": "wikipedia",
-     "estado": "2,579,147 votos (usada)"
+     "estado": "2,577,410 votos (usada)"
     }
    ],
    "serie": [
@@ -1227,6 +1234,13 @@
      "margen": 13.19936397576408,
      "pct_D": 55.63172630330881,
      "pct_R": 42.43236232754473
+    },
+    {
+     "t": "2026-12-01T04:57:40+00:00",
+     "avance": null,
+     "margen": 13.20825945425834,
+     "pct_D": 55.6692183238212,
+     "pct_R": 42.46095886956286
     }
    ]
   },
@@ -1261,7 +1275,7 @@
    "fuente": "Wikipedia (respaldo, sin % de avance)",
    "url": "https://en.wikipedia.org/wiki/2026_Florida_gubernatorial_election",
    "actualizado": null,
-   "consultado": "2026-11-29T21:55:09+00:00",
+   "consultado": "2026-12-01T04:57:59+00:00",
    "votos": {
     "D": 4030579.0,
     "R": 4135955.0,
@@ -1483,7 +1497,7 @@
    "fuente": "Wikipedia, infobox (respaldo; avance = % reportado en Wikipedia)",
    "url": "https://en.wikipedia.org/wiki/2026_Nevada_gubernatorial_election",
    "actualizado": null,
-   "consultado": "2026-11-29T21:55:09+00:00",
+   "consultado": "2026-12-01T04:58:00+00:00",
    "votos": {
     "D": 568433.0,
     "R": 482325.0,
@@ -1603,7 +1617,7 @@
    "fuente": "Pennsylvania DOS (oficial)",
    "url": "https://www.electionreturns.pa.gov/api/ElectionReturn/GET?methodName=GetSummaryData&electionid=undefined&electiontype=undefined&isactive=1",
    "actualizado": null,
-   "consultado": "2026-11-29T21:55:09+00:00",
+   "consultado": "2026-12-01T04:58:00+00:00",
    "votos": {
     "D": 3040772.0,
     "R": 1914618.0,
@@ -2038,7 +2052,7 @@
    "fuente": "Wikipedia (respaldo, sin % de avance)",
    "url": "https://en.wikipedia.org/wiki/2026_Maine_gubernatorial_election",
    "actualizado": null,
-   "consultado": "2026-11-29T21:55:10+00:00",
+   "consultado": "2026-12-01T04:58:00+00:00",
    "votos": {
     "D": 391364.0,
     "R": 272710.0,
@@ -2172,7 +2186,7 @@
    "fuente": "Wikipedia (respaldo, sin % de avance)",
    "url": "https://en.wikipedia.org/wiki/2026_Texas_gubernatorial_election",
    "actualizado": null,
-   "consultado": "2026-11-29T21:55:11+00:00",
+   "consultado": "2026-12-01T04:58:02+00:00",
    "votos": {
     "D": 5232690.0,
     "R": 4525990.0,
@@ -2331,7 +2345,7 @@
    "fuente": "Wikipedia (respaldo, sin % de avance)",
    "url": "https://en.wikipedia.org/wiki/2026_Illinois_gubernatorial_election",
    "actualizado": null,
-   "consultado": "2026-11-29T21:55:11+00:00",
+   "consultado": "2026-12-01T04:58:02+00:00",
    "votos": {
     "D": 2574606.0,
     "R": 1516219.0,
@@ -2458,7 +2472,7 @@
    "fuente": "Wikipedia, infobox (respaldo; avance = % reportado en Wikipedia)",
    "url": "https://en.wikipedia.org/wiki/2026_New_York_gubernatorial_election",
    "actualizado": null,
-   "consultado": "2026-11-29T21:55:12+00:00",
+   "consultado": "2026-12-01T04:58:03+00:00",
    "votos": {
     "D": 3670764.0,
     "R": 2457976.0,
@@ -2585,7 +2599,7 @@
    "fuente": "Wikipedia (respaldo, sin % de avance)",
    "url": "https://en.wikipedia.org/wiki/2026_Ohio_gubernatorial_election",
    "actualizado": null,
-   "consultado": "2026-11-29T21:55:12+00:00",
+   "consultado": "2026-12-01T04:58:03+00:00",
    "votos": {
     "D": 2439487.0,
     "R": 2055514.0,
@@ -2726,7 +2740,7 @@
    "fuente": "NCSBE (oficial)",
    "url": "https://er.ncsbe.gov/enr/20261103/data/results_0.txt",
    "actualizado": null,
-   "consultado": "2026-11-29T21:55:12+00:00",
+   "consultado": "2026-12-01T04:58:03+00:00",
    "votos": {
     "D": 2480649.0,
     "R": 1648867.0,
@@ -2993,7 +3007,7 @@
    "fuente": "Wikipedia (respaldo, sin % de avance)",
    "url": "https://en.wikipedia.org/wiki/2026_Wisconsin_gubernatorial_election",
    "actualizado": null,
-   "consultado": "2026-11-29T21:55:13+00:00",
+   "consultado": "2026-12-01T04:58:04+00:00",
    "votos": {
     "D": 1440993.0,
     "R": 1227676.0,
@@ -3092,7 +3106,7 @@
    "fuente": "DCBOE (oficial, 1.ª ronda RCV)",
    "url": "https://electionresults.dcboe.org/cityWide/getCityWide/2026-General-Election",
    "actualizado": null,
-   "consultado": "2026-11-29T21:55:13+00:00",
+   "consultado": "2026-12-01T04:58:04+00:00",
    "votos": {
     "D": 193348.0,
     "R": 23103.0,
